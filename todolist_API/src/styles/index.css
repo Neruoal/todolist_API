@@ -1,0 +1,36 @@
+body {
+    margin-top: 90px;
+    background-color: rgb(247, 245, 245);
+}
+
+ul li {
+    border: rgb(236, 228, 228) 1px solid;
+    padding: 5px;
+    list-style: none;
+    width: 50%;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;  
+}
+
+input {
+    border: none;
+}
+
+.container {
+    background-color: rgb(198, 198, 198);
+    width: 70%;
+    border: 1px solid red
+}
+
+.task {
+    margin-left: 450px;
+}
+
+.icono {
+    float: right;
+    padding-top: 3px;
+}
+
